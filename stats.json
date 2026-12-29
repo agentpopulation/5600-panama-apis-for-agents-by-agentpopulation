@@ -1,0 +1,34 @@
+{
+ "repo": "5600-panama-apis-for-agents-by-agentpopulation",
+ "title": "Panama API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5650,
+ "unique_urls": 5650,
+ "services": 37,
+ "formats": {
+  "json": 5650
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5086,
+  "Government & Open Data": 526,
+  "Energy": 38
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `PA` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Panama_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5650
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
